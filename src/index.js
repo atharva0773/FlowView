@@ -20,6 +20,8 @@ connectDB()  //it return promise
     console.log("MONGO DB connection failed !!!! ", error);
   });
 
+
+  // this is code`
 /*
 import express from "express";
 
